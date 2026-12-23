@@ -119,33 +119,41 @@ Backend audit result: 0 vulnerabilities.
 - Lint: Passed
 - Production Build: Passed
 
-## Code0 Activities
+## Code0 Development Activities
 
-### Activity 1: Task Validation
+### Activity 1 – Task Validation
 
-- Improved task request validation.
-- Fixed task assignment handling.
-- Added validation tests.
+- **Problem:** Task requests needed stronger validation and correct handling of unassigned tasks.
+- **Code0 assistance:** Helped identify validation gaps and improve request handling.
+- **Independent verification:** Reviewed the validation rules and tested valid and invalid task requests.
+- **Outcome:** Task validation improved and all seven initial validation tests passed.
 
-### Activity 2: Authentication and Authorization
+### Activity 2 – Authentication and Authorization
 
-- Added authentication regression tests.
-- Verified owner and assignee permissions.
-- Verified invalid and expired token handling.
+- **Problem:** Users must not access or modify tasks without appropriate permissions.
+- **Code0 assistance:** Helped develop authentication and authorization regression tests.
+- **Independent verification:** Checked JWT authentication, expired tokens, owner permissions and assignee restrictions.
+- **Outcome:** The backend test suite expanded to 16 passing tests.
 
-### Activity 3: Backend Security
+### Activity 3 – Backend Security
 
-- Added Helmet security headers.
-- Implemented request rate limiting.
-- Improved malformed request handling.
+- **Problem:** The API needed additional security protections.
+- **Code0 assistance:** Helped implement security headers, request rate limiting and error handling.
+- **Independent verification:** Reviewed security behavior and ran automated tests for malformed requests and rate limits.
+- **Outcome:** The backend test suite expanded to 19 passing tests.
 
-### Activity 4: Frontend Improvements
+### Activity 4 – Frontend UI and Accessibility
 
-- Improved Kanban board layout.
-- Added priority badges and assignee details.
-- Improved form validation and accessibility.
-- Added loading, empty and error states.
-- Improved expired session handling.
+- **Problem:** The Kanban board and task forms needed better usability and accessibility.
+- **Code0 assistance:** Helped improve visual hierarchy, priority badges, form guidance and keyboard interaction.
+- **Independent verification:** Ran frontend lint and production build checks. Browser-based accessibility interaction tests remain pending.
+- **Outcome:** Frontend lint and production build passed. API contracts and task permissions remained unchanged.
+
+## Known Limitations
+
+- The Kanban board requires horizontal scrolling on narrow screens.
+- Automated frontend UI and accessibility interaction tests are not yet implemented.
+- Automated backend testing currently covers 19 test cases.
 
 ## Screenshots
 
